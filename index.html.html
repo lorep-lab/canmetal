@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAN METAL SAS — Envases de Hojalata · Córdoba</title>
+<meta name="description" content="CAN METAL SAS — Fabricantes de envases de hojalata. Córdoba, Argentina. Stock permanente. Entrega inmediata.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#C41E1E;
+  --red2:#9e1010;
+  --ink:#09090b;
+  --d1:#111113;
+  --d2:#18181b;
+  --d3:#27272a;
+  --d4:#3f3f46;
+  --steel:#52525b;
+  --fog:#a1a1aa;
+  --mist:#d4d4d8;
+  --snow:#f4f4f5;
+  --white:#ffffff;
+  --border:rgba(255,255,255,.08);
+  --sans:'Archivo',sans-serif;
+  --narrow:'Archivo Narrow',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ink);color:var(--snow);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* ══ NAV ══ */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  height:70px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 3rem;
+  background:rgba(9,9,11,.96);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(16px);
+  transition:height .25s;
+}
+nav.scrolled{border-bottom-color:var(--red)}
+.logo{display:flex;align-items:center;gap:0;text-decoration:none}
+.logo-block{
+  background:var(--red);
+  padding:.55rem 1.1rem;
+  display:flex;flex-direction:column;
+  line-height:1;
+}
+.logo-block span{
+  font-family:var(--sans);font-weight:900;font-size:.95rem;
+  color:#fff;letter-spacing:.08em;text-transform:uppercase;
+  display:block;
+}
+.logo-divider{width:1px;height:38px;background:var(--border);margin:0 1.2rem}
+.logo-tag{font-size:.6rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--steel)}
+nav ul{list-style:none;display:flex;align-items:center;gap:2rem}
+nav a{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--fog);text-decoration:none;transition:color .15s}
+nav a:hover{color:var(--white)}
+.ncta{
+  background:var(--red)!important;color:#fff!important;
+  padding:.5rem 1.3rem!important;transition:background .15s!important;
+}
+.ncta:hover{background:var(--red2)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:.4rem}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--fog);transition:.3s}
+
+/* ══ HERO ══ */
+#hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  padding-top:70px;
+  background:var(--d1);
+  position:relative;
+}
+/* vertical rule */
+#hero::before{
+  content:'';position:absolute;left:50%;top:0;bottom:0;width:1px;
+  background:var(--border);z-index:1;pointer-events:none;
+}
+.hero-l{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:5rem 3.5rem 5rem 3rem;
+  position:relative;z-index:2;
+}
+.hero-pre{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-size:.6rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--red);margin-bottom:2rem;
+}
+.hero-pre::before{content:'';width:20px;height:1px;background:var(--red)}
+.hero-h1{
+  font-family:var(--sans);font-weight:900;
+  font-size:clamp(2.6rem,4.5vw,5.2rem);
+  line-height:.96;letter-spacing:-.02em;
+  text-transform:uppercase;color:var(--white);
+}
+.hero-h1 .accent{color:var(--red);display:block}
+.hero-sub{
+  margin-top:1.8rem;
+  font-size:.9rem;font-weight:400;color:var(--fog);line-height:1.8;max-width:420px;
+}
+.hero-actions{margin-top:2.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.btn-primary{
+  background:var(--red);color:#fff;
+  padding:.85rem 1.8rem;
+  font-family:var(--sans);font-size:.72rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;transition:background .15s;display:inline-block;
+}
+.btn-primary:hover{background:var(--red2)}
+.btn-secondary{
+  border:1px solid var(--d4);color:var(--fog);
+  padding:.85rem 1.8rem;
+  font-family:var(--sans);font-size:.72rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;transition:border-color .15s,color .15s;display:inline-block;
+}
+.btn-secondary:hover{border-color:var(--fog);color:var(--white)}
+/* stats */
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin-top:4rem;border-top:1px solid var(--border);
+}
+.hst{padding:1.2rem 1rem 0 0;border-right:1px solid var(--border)}
+.hst:last-child{border-right:none;padding-right:0}
+.hst:not(:first-child){padding-left:1rem}
+.hst-n{font-family:var(--sans);font-weight:900;font-size:2rem;color:var(--white);line-height:1;letter-spacing:-.02em}
+.hst-n span{color:var(--red)}
+.hst-l{font-size:.58rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-top:.25rem}
+
+/* hero right: photo */
+.hero-r{
+  position:relative;overflow:hidden;
+  background:var(--d2);
+}
+.hero-r img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  filter:brightness(.45) saturate(.2) contrast(1.15);
+}
+.hero-r-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to right, var(--d1) 0%, transparent 30%),
+             linear-gradient(to top, rgba(196,30,30,.12) 0%, transparent 60%);
+}
+/* data badge */
+.hero-badge{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:2rem 2.5rem;
+  background:linear-gradient(to top, rgba(9,9,11,.95) 0%, transparent 100%);
+  display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;
+}
+.hb-item{text-align:center}
+.hb-n{font-family:var(--sans);font-weight:900;font-size:1.8rem;color:var(--white);line-height:1;letter-spacing:-.02em}
+.hb-l{font-size:.56rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-top:.2rem}
+.hb-divider{width:1px;height:40px;background:var(--border);align-self:center}
+
+/* ══ TICKER ══ */
+.ticker{
+  background:var(--red);height:42px;
+  display:flex;align-items:center;overflow:hidden;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+.ticker-track{display:flex;white-space:nowrap;animation:tick 28s linear infinite}
+.ticker-track span{
+  font-family:var(--narrow);font-weight:700;font-size:.75rem;
+  letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(255,255,255,.85);padding:0 2rem;
+}
+.ticker-track span.sep{color:rgba(255,255,255,.3);padding:0;font-size:.5rem}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ══ SECCIONES ══ */
+.sec{padding:5rem 3rem}
+
+.label{
+  font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--red);display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem;
+}
+.label::before{content:'';width:16px;height:1px;background:var(--red)}
+h2{
+  font-family:var(--sans);font-weight:900;
+  font-size:clamp(1.7rem,2.8vw,2.8rem);
+  line-height:1.05;letter-spacing:-.02em;
+  text-transform:uppercase;color:var(--white);
+}
+h2 .dim{color:var(--steel)}
+.lead{font-size:.88rem;font-weight:400;color:var(--fog);line-height:1.82;max-width:500px;margin-top:.9rem}
+
+/* ══ CATÁLOGO ══ */
+#productos{background:var(--d1);padding-bottom:0}
+.cat-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem;
+}
+.btn-toggle{
+  display:inline-flex;align-items:center;gap:.6rem;
+  border:1px solid var(--d4);background:none;cursor:pointer;
+  padding:.65rem 1.3rem;
+  font-family:var(--sans);font-size:.68rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--fog);
+  transition:border-color .15s,color .15s,background .15s;
+}
+.btn-toggle:hover{border-color:var(--fog);color:var(--white)}
+.btn-toggle.open{background:var(--red);border-color:var(--red);color:#fff}
+.btn-toggle .arr{transition:transform .3s;font-size:.7rem}
+.btn-toggle.open .arr{transform:rotate(180deg)}
+
+.cat-body{max-height:0;overflow:hidden;transition:max-height .55s cubic-bezier(.4,0,.2,1)}
+.cat-body.open{max-height:9999px}
+
+/* line groups */
+.pline{border-top:1px solid var(--border)}
+.pline:last-child{border-bottom:1px solid var(--border)}
+.pline-btn{
+  width:100%;display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:1.1rem 0;background:none;border:none;
+  cursor:pointer;text-align:left;transition:background .15s;
+}
+.pline-btn:hover{background:rgba(255,255,255,.02)}
+.pline-title{
+  display:flex;align-items:center;gap:.8rem;
+  font-family:var(--narrow);font-weight:700;font-size:.9rem;
+  letter-spacing:.06em;text-transform:uppercase;
+  color:var(--fog);transition:color .15s;
+}
+.pline-title::before{
+  content:'';width:6px;height:6px;border:1px solid var(--d4);
+  flex-shrink:0;transition:background .15s,border-color .15s;
+}
+.pline-btn[aria-expanded="true"] .pline-title{color:var(--white)}
+.pline-btn[aria-expanded="true"] .pline-title::before{background:var(--red);border-color:var(--red)}
+.pline-meta{display:flex;align-items:center;gap:1.2rem}
+.pline-count{font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--d4)}
+.pline-chevron{color:var(--d4);font-size:.65rem;transition:transform .3s}
+.pline-btn[aria-expanded="true"] .pline-chevron{transform:rotate(180deg);color:var(--fog)}
+
+.pline-body{overflow:hidden;max-height:0;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
+.pline-body.open{max-height:9999px}
+.plist{display:flex;flex-direction:column;border-top:1px solid var(--border)}
+
+/* product row */
+.pi{
+  display:grid;grid-template-columns:180px 1fr;
+  border-bottom:1px solid var(--border);
+  transition:background .15s;position:relative;
+}
+.pi:last-child{border-bottom:none}
+.pi:hover{background:rgba(255,255,255,.02)}
+.pi::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red);opacity:0;transition:opacity .15s}
+.pi:hover::before{opacity:1}
+
+.pi-img{
+  width:180px;height:180px;background:var(--d2);
+  border-right:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;overflow:hidden;
+}
+.pi-img img{
+  width:100%;height:100%;object-fit:contain;padding:1rem;
+  filter:brightness(1.05) contrast(1.1) saturate(.75);
+  transition:transform .35s ease;display:block;
+}
+.pi:hover .pi-img img{transform:scale(1.05)}
+.pi-img svg{width:88%;height:88%;display:none}
+.pi-img img.err{display:none}
+.pi-img img.err+svg{display:block!important}
+
+.pi-body{padding:1.6rem 2rem;display:flex;flex-direction:column;justify-content:center}
+.pi-cat{font-size:.56rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-bottom:.4rem}
+.pi-body h3{
+  font-family:var(--narrow);font-weight:700;font-size:1.05rem;
+  text-transform:uppercase;letter-spacing:.03em;color:var(--white);margin-bottom:.4rem;
+}
+.pi-body p{font-size:.8rem;font-weight:400;color:var(--fog);line-height:1.72}
+.pi-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.7rem}
+.ptag{
+  font-size:.56rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  border:1px solid var(--border);color:var(--steel);padding:.2rem .55rem;
+}
+.ptag.r{border-color:rgba(196,30,30,.35);color:var(--red)}
+
+.cat-footer{padding:2rem 0}
+
+/* ══ NOSOTROS ══ */
+#nosotros{background:var(--d2);padding:0}
+.about-wrap{display:grid;grid-template-columns:1fr 1fr}
+.about-l{
+  padding:5rem 3rem;
+  border-right:1px solid var(--border);
+  position:relative;overflow:hidden;
+}
+/* big watermark */
+.about-l::after{
+  content:'30+';
+  position:absolute;right:-1rem;bottom:-2rem;
+  font-family:var(--sans);font-weight:900;font-size:12rem;
+  color:rgba(255,255,255,.02);line-height:1;
+  pointer-events:none;letter-spacing:-.04em;
+}
+.about-photo{
+  width:100%;height:320px;overflow:hidden;
+  margin-top:2.5rem;border-left:3px solid var(--red);
+}
+.about-photo img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  filter:brightness(.55) saturate(.25) contrast(1.15);
+}
+.about-r{padding:5rem 3rem}
+/* metrics 2x2 */
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin-bottom:2.5rem}
+.metric{background:var(--d2);padding:1.5rem 1.2rem;transition:background .15s}
+.metric:hover{background:var(--d3)}
+.metric-n{
+  font-family:var(--sans);font-weight:900;font-size:2.2rem;
+  color:var(--white);line-height:1;letter-spacing:-.03em;
+}
+.metric-n span{color:var(--red)}
+.metric-l{font-size:.58rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-top:.3rem}
+/* feats */
+.feat-list{display:flex;flex-direction:column;gap:0}
+.feat{
+  display:grid;grid-template-columns:2.5rem 1fr;gap:0;
+  padding:1.1rem 0;border-bottom:1px solid var(--border);
+  transition:background .15s;
+}
+.feat:last-child{border-bottom:none}
+.feat-n{
+  font-family:var(--sans);font-weight:900;font-size:.75rem;
+  color:var(--red);padding-top:.05rem;
+}
+.feat h4{font-size:.78rem;font-weight:700;color:var(--white);margin-bottom:.22rem;text-transform:uppercase;letter-spacing:.04em}
+.feat p{font-size:.78rem;font-weight:400;color:var(--fog);line-height:1.7}
+
+/* ══ INDUSTRIAS ══ */
+#industrias{background:var(--d1);padding:0}
+.ind-head{padding:5rem 3rem 2.5rem}
+.ind-table{border-top:1px solid var(--border)}
+.ind-row{
+  display:grid;grid-template-columns:56px 1fr auto;
+  align-items:center;
+  border-bottom:1px solid var(--border);
+  padding:0 3rem;
+  transition:background .15s;cursor:default;
+}
+.ind-row:hover{background:rgba(255,255,255,.02)}
+.ind-row:hover .ind-n{color:var(--red)}
+.ind-n{
+  font-family:var(--sans);font-weight:900;font-size:.75rem;
+  color:var(--border);letter-spacing:.08em;
+  padding:2rem 1.5rem 2rem 0;border-right:1px solid var(--border);
+  transition:color .15s;
+}
+.ind-body{padding:1.8rem 2rem}
+.ind-name{
+  font-family:var(--narrow);font-weight:700;font-size:1.15rem;
+  text-transform:uppercase;letter-spacing:.05em;color:var(--white);margin-bottom:.3rem;
+}
+.ind-desc{font-size:.78rem;font-weight:400;color:var(--fog);line-height:1.7;max-width:440px}
+.ind-tag{
+  font-size:.56rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--steel);border:1px solid var(--border);padding:.28rem .75rem;white-space:nowrap;
+}
+
+/* ══ PROCESO ══ */
+#proceso{background:var(--ink);padding:5rem 3rem}
+.proc-head{margin-bottom:3.5rem}
+.proc-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border:1px solid var(--border);
+}
+.pstep{
+  padding:2.2rem 2rem;
+  border-right:1px solid var(--border);
+  position:relative;
+}
+.pstep:last-child{border-right:none}
+/* connector line between steps */
+.pstep:not(:last-child)::after{
+  content:'';
+  position:absolute;
+  top:calc(2.2rem + 1.2rem);
+  right:-1px;
+  width:1px;height:2rem;
+  background:var(--red);opacity:.7;
+}
+.step-num{
+  font-family:var(--sans);font-weight:900;font-size:.65rem;
+  letter-spacing:.18em;text-transform:uppercase;
+  color:var(--red);margin-bottom:1rem;
+}
+.pstep h4{
+  font-family:var(--narrow);font-weight:700;font-size:.85rem;
+  text-transform:uppercase;letter-spacing:.06em;color:var(--white);margin-bottom:.5rem;
+}
+.pstep p{font-size:.78rem;font-weight:400;color:var(--fog);line-height:1.72}
+
+/* ══ CTA ══ */
+.cta-band{
+  background:var(--red);padding:4rem 3rem;
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:3rem;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.5rem,2.5vw,2.5rem)}
+.cta-band h2 .dim{color:rgba(255,255,255,.4)}
+.btn-white{
+  background:#fff;color:var(--red);
+  padding:.9rem 2rem;font-family:var(--sans);font-size:.72rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;white-space:nowrap;flex-shrink:0;
+  transition:background .15s,color .15s;display:inline-block;
+}
+.btn-white:hover{background:var(--ink);color:#fff}
+
+/* ══ CONTACTO ══ */
+#contacto{display:grid;grid-template-columns:1fr 1fr;background:var(--d2)}
+.cl{padding:5rem 3rem;border-right:1px solid var(--border)}
+.cr{padding:5rem 3rem}
+.ci-list{display:flex;flex-direction:column;margin-top:2.5rem;border-top:1px solid var(--border)}
+.ci{display:flex;align-items:flex-start;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--border)}
+.ci-ico{
+  width:34px;height:34px;flex-shrink:0;
+  border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  transition:border-color .15s;margin-top:.05rem;
+}
+.ci:hover .ci-ico{border-color:var(--red)}
+.ci-ico svg{width:13px;height:13px;stroke:var(--red);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ci-l{font-size:.56rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:.2rem}
+.ci-v{font-size:.83rem;font-weight:400;color:var(--fog)}
+.ci-v a{color:var(--fog);text-decoration:none;transition:color .15s}
+.ci-v a:hover{color:var(--white)}
+/* form */
+.form-title{
+  font-family:var(--narrow);font-weight:700;font-size:1.3rem;
+  text-transform:uppercase;letter-spacing:.04em;
+  color:var(--white);margin-bottom:1.8rem;
+}
+.fg{margin-bottom:.85rem}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+label{display:block;font-size:.56rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:.32rem}
+input,select,textarea{
+  width:100%;padding:.7rem .95rem;
+  background:var(--d3);border:1px solid var(--border);
+  color:var(--snow);font-family:var(--sans);font-size:.84rem;
+  outline:none;border-radius:0;transition:border-color .15s;-webkit-appearance:none;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--fog)}
+input::placeholder,textarea::placeholder{color:var(--steel)}
+select{cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2352525b' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center}
+select option{background:var(--d3)}
+textarea{resize:vertical;min-height:108px}
+.bsub{
+  width:100%;padding:.95rem;border:none;cursor:pointer;
+  background:var(--red);color:#fff;
+  font-family:var(--sans);font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+  transition:background .15s;
+}
+.bsub:hover{background:var(--red2)}
+
+/* ══ FOOTER ══ */
+footer{background:var(--ink);border-top:2px solid var(--red);padding:3.5rem 3rem 2rem}
+.fg-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem}
+.fb-logo{display:flex;align-items:center;gap:0;text-decoration:none;margin-bottom:.9rem}
+.fb-logo .logo-block{padding:.4rem .85rem}
+.fb-logo .logo-block span{font-size:.82rem}
+.fb-desc{font-size:.75rem;font-weight:400;color:var(--steel);line-height:1.75;max-width:190px}
+.fc h5{font-size:.58rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--fog);margin-bottom:.9rem}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.fc a{font-size:.75rem;font-weight:400;color:var(--steel);text-decoration:none;transition:color .15s}
+.fc a:hover{color:var(--white)}
+.fbot{
+  margin-top:2.5rem;padding-top:1.2rem;
+  border-top:1px solid var(--border);
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
+}
+.fbot p{font-size:.68rem;color:var(--steel)}
+.fbadges{display:flex;gap:.7rem}
+.fbadge{font-size:.56rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--steel);border:1px solid var(--border);padding:.22rem .6rem}
+
+/* WA */
+.wa{
+  position:fixed;bottom:2rem;right:2rem;z-index:999;
+  width:50px;height:50px;border-radius:50%;
+  background:#25d366;display:flex;align-items:center;justify-content:center;
+  text-decoration:none;box-shadow:0 2px 16px rgba(37,211,102,.35);
+  transition:transform .2s,box-shadow .2s;
+}
+.wa:hover{transform:scale(1.06);box-shadow:0 4px 24px rgba(37,211,102,.5)}
+.wa svg{width:23px;height:23px;fill:#fff}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease}
+.rv.on{opacity:1;transform:none}
+.rvl{opacity:0;transform:translateX(-14px);transition:opacity .5s ease,transform .5s ease}
+.rvl.on{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:1080px){
+  nav{padding:0 1.5rem}
+  nav ul{display:none}
+  nav ul.open{
+    display:flex;flex-direction:column;align-items:flex-start;
+    position:fixed;top:70px;left:0;right:0;
+    background:rgba(9,9,11,.99);
+    border-bottom:1px solid var(--border);
+    padding:1rem 0;z-index:800;
+  }
+  nav ul.open li{width:100%}
+  nav ul.open a{display:block;padding:.85rem 1.5rem;border-bottom:1px solid var(--border);font-size:.82rem}
+  .hamburger{display:flex}
+  #hero{grid-template-columns:1fr}
+  #hero::before{display:none}
+  .hero-r{height:260px}
+  .hero-l{padding:4rem 1.5rem 3rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .sec{padding:4rem 1.5rem}
+  .about-wrap{grid-template-columns:1fr}
+  .about-l{border-right:none;border-bottom:1px solid var(--border);padding:4rem 1.5rem}
+  .about-r{padding:4rem 1.5rem}
+  .about-l::after{display:none}
+  .ind-head{padding:4rem 1.5rem 2rem}
+  .ind-row{padding:0 1.5rem;grid-template-columns:44px 1fr auto}
+  .ind-n{padding-right:1rem;margin-right:1rem}
+  #proceso{padding:4rem 1.5rem}
+  .proc-grid{grid-template-columns:1fr 1fr}
+  .pstep::after{display:none}
+  .cta-band{grid-template-columns:1fr;gap:2rem;padding:3.5rem 1.5rem}
+  #contacto{grid-template-columns:1fr}
+  .cl{border-right:none;border-bottom:1px solid var(--border);padding:4rem 1.5rem}
+  .cr{padding:4rem 1.5rem}
+  .fg-grid{grid-template-columns:1fr 1fr;gap:2rem}
+  footer{padding:3rem 1.5rem 1.5rem}
+  .frow{grid-template-columns:1fr}
+  .pi{grid-template-columns:130px 1fr}
+  .pi-img{width:130px;height:130px}
+  .cat-head{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:600px){
+  .fg-grid{grid-template-columns:1fr}
+  .proc-grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .pi{grid-template-columns:1fr}
+  .pi-img{width:100%;height:160px;border-right:none;border-bottom:1px solid var(--border)}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="logo">
+    <div class="logo-block">
+      <span>CAN</span>
+      <span>METAL</span>
+    </div>
+    <div class="logo-divider"></div>
+    <span class="logo-tag">Envases de Hojalata · Córdoba</span>
+  </a>
+  <ul id="navul">
+    <li><a href="#productos">Catálogo</a></li>
+    <li><a href="#nosotros">Empresa</a></li>
+    <li><a href="#industrias">Industrias</a></li>
+    <li><a href="#proceso">Proceso</a></li>
+    <li><a href="#contacto" class="ncta">Cotizar</a></li>
+  </ul>
+  <button class="hamburger" id="hbg" aria-label="Menú"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-l">
+    <div class="hero-pre">Córdoba, Argentina — Est. 1990</div>
+    <h1 class="hero-h1">
+      Fabricantes<br>
+      de envases<br>
+      <span class="accent">de hojalata</span>
+    </h1>
+    <p class="hero-sub">Diseño, matricería y producción 100% propios. De 125 cc a 24 litros. Stock permanente para las líneas principales, entrega inmediata y trabajos especiales a medida.</p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn-primary">Solicitar cotización</a>
+      <a href="#productos" class="btn-secondary">Ver catálogo</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hst"><div class="hst-n">+<span>30</span></div><div class="hst-l">Años en el mercado</div></div>
+      <div class="hst"><div class="hst-n"><span>7</span></div><div class="hst-l">Líneas de producto</div></div>
+      <div class="hst"><div class="hst-n"><span>24</span>h</div><div class="hst-l">Tiempo de respuesta</div></div>
+      <div class="hst"><div class="hst-n"><span>100</span>%</div><div class="hst-l">Fabricación propia</div></div>
+    </div>
+  </div>
+  <div class="hero-r">
+    <img src="http://www.canmetalenvases.com/images/fabrica.jpg" alt="Planta CAN METAL SAS" onerror="this.style.opacity=0">
+    <div class="hero-r-overlay"></div>
+    <div class="hero-badge">
+      <div class="hb-item"><div class="hb-n">125cc</div><div class="hb-l">Mínimo</div></div>
+      <div class="hb-divider"></div>
+      <div class="hb-item"><div class="hb-n">24 L</div><div class="hb-l">Máximo</div></div>
+      <div class="hb-divider"></div>
+      <div class="hb-item"><div class="hb-n">7</div><div class="hb-l">Líneas</div></div>
+      <div class="hb-divider"></div>
+      <div class="hb-item"><div class="hb-n">ARG</div><div class="hb-l">Fabricación</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>Cierre Doble Contacto</span><span class="sep">◆</span>
+    <span>Línea Pails</span><span class="sep">◆</span>
+    <span>Tapa Hermética</span><span class="sep">◆</span>
+    <span>Tapón Plástico</span><span class="sep">◆</span>
+    <span>Envases Masilla</span><span class="sep">◆</span>
+    <span>Envases Especiales</span><span class="sep">◆</span>
+    <span>Litografiados & Neutros</span><span class="sep">◆</span>
+    <span>Stock Permanente</span><span class="sep">◆</span>
+    <span>Entrega Inmediata</span><span class="sep">◆</span>
+    <span>Cierre Doble Contacto</span><span class="sep">◆</span>
+    <span>Línea Pails</span><span class="sep">◆</span>
+    <span>Tapa Hermética</span><span class="sep">◆</span>
+    <span>Tapón Plástico</span><span class="sep">◆</span>
+    <span>Envases Masilla</span><span class="sep">◆</span>
+    <span>Envases Especiales</span><span class="sep">◆</span>
+    <span>Litografiados & Neutros</span><span class="sep">◆</span>
+    <span>Stock Permanente</span><span class="sep">◆</span>
+    <span>Entrega Inmediata</span><span class="sep">◆</span>
+  </div>
+</div>
+
+<!-- CATÁLOGO -->
+<section id="productos" class="sec">
+  <div class="cat-head rv">
+    <div>
+      <div class="label">Catálogo de productos</div>
+      <h2>Siete líneas de <span class="dim">envases metálicos</span></h2>
+      <p class="lead">Neutros, litografiados y con tratamientos de barniz. De 125 cc a 24 litros para cualquier industria.</p>
+    </div>
+    <button class="btn-toggle" id="catToggle" aria-expanded="false">
+      <span>Ver catálogo completo</span>
+      <span class="arr">▾</span>
+    </button>
+  </div>
+
+  <div class="cat-body" id="catBody">
+
+    <!-- L1 -->
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Cierre Doble Contacto — Tapa Americana</span>
+        <div class="pline-meta"><span class="pline-count">4 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-neutro_250-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 130" fill="none"><defs><linearGradient id="s1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="35%" stop-color="#444"/><stop offset="55%" stop-color="#555"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient></defs><rect x="20" y="25" width="80" height="85" rx="2" fill="url(#s1)"/><rect x="30" y="25" width="13" height="85" rx="1" fill="rgba(255,255,255,.06)"/><rect x="20" y="62" width="80" height="30" fill="rgba(0,0,0,.25)"/><rect x="20" y="62" width="80" height=".8" fill="rgba(255,255,255,.12)"/><rect x="20" y="92" width="80" height=".8" fill="rgba(255,255,255,.12)"/><rect x="28" y="70" width="50" height="3.5" rx="1.5" fill="rgba(255,255,255,.2)"/><rect x="28" y="79" width="36" height="2.5" rx="1" fill="rgba(255,255,255,.1)"/><rect x="28" y="84" width="26" height="5" fill="#C41E1E" rx="1"/><ellipse cx="60" cy="26" rx="40" ry="7" fill="#3a3a3a"/><ellipse cx="60" cy="23" rx="36" ry="5" fill="#444"/><ellipse cx="60" cy="21" rx="31" ry="3.5" fill="#4a4a4a"/><ellipse cx="60" cy="109" rx="40" ry="6" fill="#1a1a1a"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa americana · Pequeño formato</div><h3>Envase neutro 225 / 250 cc</h3><p>Cierre doble contacto de alta hermeticidad. Ideal para pinturas, barnices y productos de uso técnico de pequeño volumen.</p><div class="pi-tags"><span class="ptag r">225 / 250 cc</span><span class="ptag">Neutro</span><span class="ptag">Stock permanente</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-neutro_1000-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 140" fill="none"><defs><linearGradient id="s2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="38%" stop-color="#424242"/><stop offset="58%" stop-color="#525252"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient></defs><rect x="18" y="20" width="84" height="100" rx="2" fill="url(#s2)"/><rect x="28" y="20" width="14" height="100" rx="1" fill="rgba(255,255,255,.06)"/><rect x="18" y="66" width="84" height="36" fill="rgba(0,0,0,.25)"/><rect x="18" y="66" width="84" height=".8" fill="rgba(255,255,255,.12)"/><rect x="18" y="102" width="84" height=".8" fill="rgba(255,255,255,.12)"/><rect x="26" y="75" width="54" height="3.5" rx="1.5" fill="rgba(255,255,255,.2)"/><rect x="26" y="84" width="38" height="2.5" rx="1" fill="rgba(255,255,255,.1)"/><rect x="26" y="91" width="28" height="6" fill="#C41E1E" rx="1"/><ellipse cx="60" cy="21" rx="42" ry="7.5" fill="#363636"/><ellipse cx="60" cy="18" rx="38" ry="5.5" fill="#404040"/><ellipse cx="60" cy="15" rx="33" ry="4" fill="#464646"/><ellipse cx="60" cy="119" rx="42" ry="6.5" fill="#1c1c1c"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa americana · 1 litro</div><h3>Envase neutro 900 / 1000 cc</h3><p>El formato de 1 litro más demandado por la industria. Acabado neutro, disponible en versión litografiada.</p><div class="pi-tags"><span class="ptag r">900 / 1000 cc</span><span class="ptag">Neutro</span><span class="ptag">Litografiado disponible</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-doble_4l_neutro-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 150" fill="none"><defs><linearGradient id="s3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#181818"/><stop offset="35%" stop-color="#3e3e3e"/><stop offset="55%" stop-color="#4e4e4e"/><stop offset="100%" stop-color="#181818"/></linearGradient></defs><rect x="15" y="18" width="90" height="115" rx="3" fill="url(#s3)"/><rect x="26" y="18" width="15" height="115" rx="1" fill="rgba(255,255,255,.06)"/><rect x="15" y="72" width="90" height="40" fill="rgba(0,0,0,.22)"/><rect x="15" y="72" width="90" height=".8" fill="rgba(255,255,255,.12)"/><rect x="15" y="112" width="90" height=".8" fill="rgba(255,255,255,.12)"/><rect x="24" y="81" width="60" height="4" rx="2" fill="rgba(255,255,255,.2)"/><rect x="24" y="91" width="44" height="3" rx="1.5" fill="rgba(255,255,255,.1)"/><rect x="24" y="99" width="32" height="7" fill="#C41E1E" rx="1.5"/><ellipse cx="60" cy="19" rx="45" ry="8.5" fill="#343434"/><ellipse cx="60" cy="16" rx="41" ry="6" fill="#3c3c3c"/><ellipse cx="60" cy="13" rx="35" ry="4.5" fill="#424242"/><ellipse cx="60" cy="132" rx="45" ry="7.5" fill="#181818"/><path d="M 28 13 Q 60 -5 92 13" stroke="#555" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="28" cy="13" r="4.5" fill="#444"/><circle cx="92" cy="13" r="4.5" fill="#444"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa americana · 4 litros</div><h3>Envase neutro 3600 / 4000 cc</h3><p>Alta resistencia estructural. El formato más utilizado por la industria de pinturas industriales y domésticas a nivel nacional.</p><div class="pi-tags"><span class="ptag r">3600 / 4000 cc</span><span class="ptag">Neutro</span><span class="ptag">Litografiado disponible</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-222-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 150" fill="none"><defs><linearGradient id="s4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a0808"/><stop offset="35%" stop-color="#b81818"/><stop offset="55%" stop-color="#c82020"/><stop offset="100%" stop-color="#7a0808"/></linearGradient></defs><rect x="15" y="18" width="90" height="115" rx="3" fill="url(#s4)"/><rect x="26" y="18" width="15" height="115" rx="1" fill="rgba(255,255,255,.08)"/><rect x="15" y="68" width="90" height="44" fill="rgba(0,0,0,.2)"/><rect x="15" y="68" width="90" height="1" fill="rgba(255,255,255,.2)"/><rect x="15" y="112" width="90" height="1" fill="rgba(255,255,255,.2)"/><rect x="24" y="78" width="62" height="4.5" rx="2" fill="rgba(255,255,255,.35)"/><rect x="24" y="89" width="46" height="3" rx="1.5" fill="rgba(255,255,255,.18)"/><ellipse cx="60" cy="19" rx="45" ry="8.5" fill="#a81818"/><ellipse cx="60" cy="16" rx="41" ry="6" fill="#b81818"/><ellipse cx="60" cy="13" rx="35" ry="4.5" fill="#981010"/><ellipse cx="60" cy="132" rx="45" ry="7.5" fill="#500"/><path d="M 28 13 Q 60 -5 92 13" stroke="#c06060" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="28" cy="13" r="4.5" fill="#904040"/><circle cx="92" cy="13" r="4.5" fill="#904040"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa americana · Litografiado</div><h3>Envase litografiado 4000 cc</h3><p>Impresión litográfica personalizada sobre el cuerpo. Identidad de marca visible en punto de venta industrial.</p><div class="pi-tags"><span class="ptag r">4000 cc</span><span class="ptag">Litografiado</span><span class="ptag">Personalizable</span></div></div></div>
+      </div></div>
+    </div>
+
+    <!-- L2 -->
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Línea Pails — Tapa Desmontable</span>
+        <div class="pline-meta"><span class="pline-count">4 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-ara%C3%B1a_neutro-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 160" fill="none"><defs><linearGradient id="p1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#181818"/><stop offset="35%" stop-color="#3a3a3a"/><stop offset="55%" stop-color="#484848"/><stop offset="100%" stop-color="#181818"/></linearGradient></defs><rect x="10" y="22" width="100" height="125" rx="4" fill="url(#p1)"/><rect x="22" y="22" width="17" height="125" rx="2" fill="rgba(255,255,255,.06)"/><rect x="10" y="78" width="100" height="46" fill="rgba(0,0,0,.22)"/><rect x="10" y="78" width="100" height="1" fill="rgba(255,255,255,.12)"/><rect x="10" y="124" width="100" height="1" fill="rgba(255,255,255,.12)"/><rect x="20" y="89" width="66" height="4.5" rx="2" fill="rgba(255,255,255,.2)"/><rect x="20" y="100" width="50" height="3" rx="1.5" fill="rgba(255,255,255,.1)"/><rect x="20" y="109" width="32" height="8" fill="#C41E1E" rx="2"/><ellipse cx="60" cy="23" rx="50" ry="9.5" fill="#343434"/><ellipse cx="60" cy="20" rx="46" ry="7" fill="#3c3c3c"/><ellipse cx="60" cy="17" rx="40" ry="5.5" fill="#424242"/><ellipse cx="60" cy="23" rx="50" ry="9.5" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1.5"/><ellipse cx="60" cy="146" rx="50" ry="8" fill="#1a1a1a"/><path d="M 23 18 Q 60 -4 97 18" stroke="#555" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="23" cy="18" r="5.5" fill="#444"/><circle cx="97" cy="18" r="5.5" fill="#444"/></svg></div><div class="pi-body"><div class="pi-cat">Pail · 20 litros · Neutro</div><h3>Envase 20000 cc neutro</h3><p>Balde industrial de 20 litros con tapa desmontable de fácil apertura y cierre hermético. Acabado neutro.</p><div class="pi-tags"><span class="ptag r">20 litros</span><span class="ptag">Neutro</span><span class="ptag">Tapa desmontable</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-ara%C3%B1a_negro-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 160" fill="none"><defs><linearGradient id="p2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#060606"/><stop offset="35%" stop-color="#181818"/><stop offset="55%" stop-color="#222"/><stop offset="100%" stop-color="#060606"/></linearGradient></defs><rect x="10" y="22" width="100" height="125" rx="4" fill="url(#p2)"/><rect x="22" y="22" width="17" height="125" rx="2" fill="rgba(255,255,255,.04)"/><rect x="10" y="78" width="100" height="46" fill="rgba(196,30,30,.08)"/><rect x="10" y="78" width="100" height="1" fill="rgba(196,30,30,.3)"/><rect x="10" y="124" width="100" height="1" fill="rgba(196,30,30,.3)"/><rect x="20" y="89" width="66" height="4.5" rx="2" fill="rgba(255,255,255,.28)"/><rect x="20" y="100" width="50" height="3" rx="1.5" fill="rgba(255,255,255,.14)"/><rect x="20" y="109" width="32" height="8" fill="#C41E1E" rx="2"/><ellipse cx="60" cy="23" rx="50" ry="9.5" fill="#1e1e1e"/><ellipse cx="60" cy="20" rx="46" ry="7" fill="#181818"/><ellipse cx="60" cy="17" rx="40" ry="5.5" fill="#141414"/><ellipse cx="60" cy="146" rx="50" ry="8" fill="#0a0a0a"/><path d="M 23 18 Q 60 -4 97 18" stroke="#333" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="23" cy="18" r="5.5" fill="#2a2a2a"/><circle cx="97" cy="18" r="5.5" fill="#2a2a2a"/></svg></div><div class="pi-body"><div class="pi-cat">Pail · 20 litros · Litografiado</div><h3>Envase 20000 cc litografiado negro</h3><p>Litografía en negro sobre balde de 20 litros. Identificación de marca para productos industriales de alto volumen.</p><div class="pi-tags"><span class="ptag r">20 litros</span><span class="ptag">Litografiado negro</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-ara%C3%B1a_blanco-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 160" fill="none"><defs><linearGradient id="p3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#282830"/><stop offset="35%" stop-color="#404060"/><stop offset="55%" stop-color="#505070"/><stop offset="100%" stop-color="#282830"/></linearGradient></defs><rect x="10" y="22" width="100" height="125" rx="4" fill="url(#p3)"/><rect x="22" y="22" width="17" height="125" rx="2" fill="rgba(255,255,255,.06)"/><rect x="10" y="78" width="100" height="46" fill="rgba(255,255,255,.05)"/><rect x="10" y="78" width="100" height="1" fill="rgba(255,255,255,.18)"/><rect x="10" y="124" width="100" height="1" fill="rgba(255,255,255,.18)"/><rect x="20" y="89" width="66" height="4.5" rx="2" fill="rgba(255,255,255,.32)"/><rect x="20" y="100" width="50" height="3" rx="1.5" fill="rgba(255,255,255,.16)"/><rect x="20" y="109" width="32" height="8" fill="#C41E1E" rx="2"/><ellipse cx="60" cy="23" rx="50" ry="9.5" fill="#383848"/><ellipse cx="60" cy="20" rx="46" ry="7" fill="#2e2e3e"/><ellipse cx="60" cy="17" rx="40" ry="5.5" fill="#242432"/><ellipse cx="60" cy="146" rx="50" ry="8" fill="#181820"/><path d="M 23 18 Q 60 -4 97 18" stroke="#505060" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="23" cy="18" r="5.5" fill="#404050"/><circle cx="97" cy="18" r="5.5" fill="#404050"/></svg></div><div class="pi-body"><div class="pi-cat">Pail · 20 litros · Litografiado</div><h3>Envase 20000 cc litografiado blanco</h3><p>Litografía en blanco sobre balde de 20 litros. Imagen de marca diferenciada para productos de consumo.</p><div class="pi-tags"><span class="ptag r">20 litros</span><span class="ptag">Litografiado blanco</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-pails_1-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 130 170" fill="none"><defs><linearGradient id="p4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#161616"/><stop offset="35%" stop-color="#383838"/><stop offset="55%" stop-color="#464646"/><stop offset="100%" stop-color="#161616"/></linearGradient></defs><rect x="8" y="22" width="114" height="138" rx="5" fill="url(#p4)"/><rect x="21" y="22" width="19" height="138" rx="2" fill="rgba(255,255,255,.055)"/><rect x="8" y="88" width="114" height="50" fill="rgba(0,0,0,.2)"/><rect x="8" y="88" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="8" y="138" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="20" y="100" width="74" height="5" rx="2.5" fill="rgba(255,255,255,.2)"/><rect x="20" y="112" width="56" height="3.5" rx="1.5" fill="rgba(255,255,255,.1)"/><rect x="20" y="121" width="40" height="9" fill="#C41E1E" rx="2"/><ellipse cx="65" cy="23" rx="57" ry="10" fill="#303030"/><ellipse cx="65" cy="20" rx="52" ry="7.5" fill="#383838"/><ellipse cx="65" cy="17" rx="46" ry="6" fill="#3e3e3e"/><ellipse cx="65" cy="159" rx="57" ry="9" fill="#181818"/><path d="M 21 17 Q 65 -5 109 17" stroke="#505050" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="21" cy="17" r="6" fill="#424242"/><circle cx="109" cy="17" r="6" fill="#424242"/></svg></div><div class="pi-body"><div class="pi-cat">Pail · Máxima capacidad</div><h3>Envase 24000 cc litografiado</h3><p>24 litros con tapa desmontable y litografía. La solución de máxima capacidad para volúmenes industriales.</p><div class="pi-tags"><span class="ptag r">24 litros</span><span class="ptag">Litografiado</span><span class="ptag">Gran capacidad</span></div></div></div>
+      </div></div>
+    </div>
+
+    <!-- L3 -->
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Línea Tapa Hermética</span>
+        <div class="pline-meta"><span class="pline-count">4 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-hermetica_2_1l-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 140" fill="none"><defs><linearGradient id="h1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="40%" stop-color="#404040"/><stop offset="60%" stop-color="#505050"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient></defs><rect x="18" y="20" width="84" height="100" rx="3" fill="url(#h1)"/><rect x="28" y="20" width="14" height="100" rx="1" fill="rgba(255,255,255,.06)"/><rect x="18" y="64" width="84" height="36" fill="rgba(0,0,0,.22)"/><rect x="18" y="64" width="84" height=".8" fill="rgba(255,255,255,.12)"/><rect x="18" y="100" width="84" height=".8" fill="rgba(255,255,255,.12)"/><rect x="26" y="73" width="54" height="3.5" rx="1.5" fill="rgba(255,255,255,.2)"/><rect x="26" y="83" width="38" height="3" rx="1" fill="rgba(255,255,255,.1)"/><rect x="26" y="90" width="26" height="6" fill="#C41E1E" rx="1"/><ellipse cx="60" cy="21" rx="42" ry="8" fill="#363636"/><ellipse cx="60" cy="18" rx="38" ry="6" fill="#404040"/><ellipse cx="60" cy="15" rx="33" ry="4.5" fill="#464646"/><ellipse cx="60" cy="21" rx="42" ry="8" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="2"/><ellipse cx="60" cy="119" rx="42" ry="7" fill="#1c1c1c"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa hermética · 1 litro</div><h3>Envase neutro 1000 cc</h3><p>Cierre hermético de máxima seguridad. Apto para diluyentes, solventes y productos químicos agresivos.</p><div class="pi-tags"><span class="ptag r">1000 cc</span><span class="ptag">Neutro</span><span class="ptag">Cierre hermético</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-hermetica_4l-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 150" fill="none"><defs><linearGradient id="h2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a0808"/><stop offset="38%" stop-color="#b01818"/><stop offset="58%" stop-color="#c01818"/><stop offset="100%" stop-color="#7a0808"/></linearGradient></defs><rect x="15" y="18" width="90" height="115" rx="3" fill="url(#h2)"/><rect x="26" y="18" width="15" height="115" rx="1" fill="rgba(255,255,255,.08)"/><rect x="15" y="70" width="90" height="42" fill="rgba(0,0,0,.2)"/><rect x="15" y="70" width="90" height="1" fill="rgba(255,255,255,.22)"/><rect x="15" y="112" width="90" height="1" fill="rgba(255,255,255,.22)"/><rect x="24" y="80" width="62" height="4.5" rx="2" fill="rgba(255,255,255,.35)"/><rect x="24" y="92" width="46" height="3" rx="1.5" fill="rgba(255,255,255,.18)"/><ellipse cx="60" cy="19" rx="45" ry="8.5" fill="#a01818"/><ellipse cx="60" cy="16" rx="41" ry="6.5" fill="#b01818"/><ellipse cx="60" cy="13" rx="36" ry="5" fill="#901010"/><ellipse cx="60" cy="19" rx="45" ry="8.5" fill="none" stroke="rgba(255,180,180,.15)" stroke-width="2.5"/><ellipse cx="60" cy="132" rx="45" ry="7.5" fill="#500"/><path d="M 28 13 Q 60 -4 92 13" stroke="#b06060" stroke-width="7.5" fill="none" stroke-linecap="round"/><circle cx="28" cy="13" r="5" fill="#904040"/><circle cx="92" cy="13" r="5" fill="#904040"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa hermética · 4 litros</div><h3>Envase litografiado 4000 cc</h3><p>Cierre hermético con litografía de marca. Alta resistencia química para productos industriales agresivos.</p><div class="pi-tags"><span class="ptag r">4000 cc</span><span class="ptag">Litografiado</span><span class="ptag">Alta resistencia química</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-especial-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 130 155" fill="none"><defs><linearGradient id="h3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#181818"/><stop offset="38%" stop-color="#3c3c3c"/><stop offset="58%" stop-color="#4a4a4a"/><stop offset="100%" stop-color="#181818"/></linearGradient></defs><rect x="8" y="18" width="114" height="130" rx="4" fill="url(#h3)"/><rect x="21" y="18" width="17" height="130" rx="2" fill="rgba(255,255,255,.06)"/><rect x="8" y="78" width="114" height="46" fill="rgba(0,0,0,.2)"/><rect x="8" y="78" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="8" y="124" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="20" y="90" width="72" height="5" rx="2.5" fill="rgba(255,255,255,.2)"/><rect x="20" y="114" width="36" height="8" fill="#C41E1E" rx="2"/><ellipse cx="65" cy="19" rx="57" ry="10" fill="#343434"/><ellipse cx="65" cy="16" rx="52" ry="7.5" fill="#3c3c3c"/><ellipse cx="65" cy="13" rx="46" ry="6" fill="#424242"/><ellipse cx="65" cy="19" rx="57" ry="10" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="2.5"/><ellipse cx="65" cy="147" rx="57" ry="9" fill="#1a1a1a"/><path d="M 21 13 Q 65 -5 109 13" stroke="#555" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="21" cy="13" r="5.5" fill="#484848"/><circle cx="109" cy="13" r="5.5" fill="#484848"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa hermética · Gran formato</div><h3>Envase neutro con manija 10L / 18L</h3><p>Gran formato con tapa hermética y manija metálica integrada. Máxima seguridad en volúmenes industriales.</p><div class="pi-tags"><span class="ptag r">10L / 18L</span><span class="ptag">Con manija</span><span class="ptag">Neutro</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-hermetica_4_18l-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 130 155" fill="none"><defs><linearGradient id="h4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#060e1a"/><stop offset="38%" stop-color="#1c3a60"/><stop offset="58%" stop-color="#244870"/><stop offset="100%" stop-color="#060e1a"/></linearGradient></defs><rect x="8" y="18" width="114" height="130" rx="4" fill="url(#h4)"/><rect x="21" y="18" width="17" height="130" rx="2" fill="rgba(255,255,255,.055)"/><rect x="8" y="76" width="114" height="50" fill="rgba(0,0,0,.22)"/><rect x="8" y="76" width="114" height="1" fill="rgba(100,160,220,.25)"/><rect x="8" y="126" width="114" height="1" fill="rgba(100,160,220,.25)"/><rect x="20" y="88" width="74" height="5.5" rx="2.5" fill="rgba(255,255,255,.32)"/><rect x="20" y="112" width="42" height="9" fill="#C41E1E" rx="2"/><ellipse cx="65" cy="19" rx="57" ry="10" fill="#1e3858"/><ellipse cx="65" cy="16" rx="52" ry="7.5" fill="#163048"/><ellipse cx="65" cy="13" rx="46" ry="6" fill="#102438"/><ellipse cx="65" cy="19" rx="57" ry="10" fill="none" stroke="rgba(100,160,220,.18)" stroke-width="2.5"/><ellipse cx="65" cy="147" rx="57" ry="9" fill="#081428"/><path d="M 21 13 Q 65 -5 109 13" stroke="#3a5888" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="21" cy="13" r="5.5" fill="#2e4870"/><circle cx="109" cy="13" r="5.5" fill="#2e4870"/></svg></div><div class="pi-body"><div class="pi-cat">Tapa hermética · Gran formato · Litografiado</div><h3>Envase litografiado con manija 10L / 18L</h3><p>Gran formato litografiado con tapa hermética y manija. Referencia de la industria química a granel.</p><div class="pi-tags"><span class="ptag r">10L / 18L</span><span class="ptag">Con manija</span><span class="ptag">Litografiado</span></div></div></div>
+      </div></div>
+    </div>
+
+    <!-- L4-7 collapsed for brevity, same structure -->
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Línea con Tapón Plástico / Boquilla</span>
+        <div class="pline-meta"><span class="pline-count">3 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-tapon_4-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 110 130" fill="none"><defs><linearGradient id="t1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1c1c1c"/><stop offset="42%" stop-color="#424242"/><stop offset="62%" stop-color="#525252"/><stop offset="100%" stop-color="#1c1c1c"/></linearGradient></defs><rect x="20" y="28" width="70" height="88" rx="3" fill="url(#t1)"/><rect x="29" y="28" width="12" height="88" rx="1" fill="rgba(255,255,255,.06)"/><rect x="20" y="62" width="70" height="30" fill="rgba(0,0,0,.22)"/><rect x="20" y="62" width="70" height=".8" fill="rgba(255,255,255,.12)"/><rect x="20" y="92" width="70" height=".8" fill="rgba(255,255,255,.12)"/><rect x="27" y="70" width="42" height="3.5" rx="1.5" fill="rgba(255,255,255,.2)"/><ellipse cx="55" cy="29" rx="35" ry="7" fill="#363636"/><ellipse cx="55" cy="26" rx="31" ry="5.5" fill="#3e3e3e"/><circle cx="55" cy="22" r="10" fill="#2e2e2e"/><circle cx="55" cy="20" r="7" fill="#C41E1E"/><circle cx="55" cy="18" r="4" fill="#d82020"/><ellipse cx="55" cy="115" rx="35" ry="6" fill="#1a1a1a"/></svg></div><div class="pi-body"><div class="pi-cat">Tapón plástico · 500 cc</div><h3>Envase neutro 500 cc</h3><p>500 cc con tapón plástico de boquilla. Vertido controlado para diluyentes y aceites técnicos.</p><div class="pi-tags"><span class="ptag r">500 cc</span><span class="ptag">Tapón plástico</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-tapon_3-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 140" fill="none"><defs><linearGradient id="t2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="40%" stop-color="#3e3e3e"/><stop offset="60%" stop-color="#4e4e4e"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient></defs><rect x="18" y="26" width="84" height="100" rx="3" fill="url(#t2)"/><rect x="28" y="26" width="14" height="100" rx="1" fill="rgba(255,255,255,.06)"/><rect x="18" y="68" width="84" height="36" fill="rgba(0,0,0,.22)"/><rect x="18" y="68" width="84" height=".8" fill="rgba(255,255,255,.12)"/><rect x="18" y="104" width="84" height=".8" fill="rgba(255,255,255,.12)"/><rect x="26" y="78" width="54" height="4" rx="2" fill="rgba(255,255,255,.2)"/><rect x="26" y="94" width="28" height="6" fill="#C41E1E" rx="1.5"/><ellipse cx="60" cy="27" rx="42" ry="8" fill="#343434"/><ellipse cx="60" cy="24" rx="38" ry="6" fill="#3c3c3c"/><circle cx="60" cy="20" r="11" fill="#2c2c2c"/><circle cx="60" cy="18" r="7.5" fill="#C41E1E"/><circle cx="60" cy="15.5" r="4.5" fill="#d82020"/><ellipse cx="60" cy="125" rx="42" ry="7.5" fill="#1c1c1c"/></svg></div><div class="pi-body"><div class="pi-cat">Tapón plástico · 1 litro</div><h3>Envase neutro 1000 cc</h3><p>1 litro con tapón boquilla. Dosificación controlada para líquidos técnicos e industriales.</p><div class="pi-tags"><span class="ptag r">1000 cc</span><span class="ptag">Tapón plástico</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-tapon_1-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 130 160" fill="none"><defs><linearGradient id="t3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#161616"/><stop offset="37%" stop-color="#363636"/><stop offset="57%" stop-color="#444"/><stop offset="100%" stop-color="#161616"/></linearGradient></defs><rect x="8" y="24" width="114" height="128" rx="4" fill="url(#t3)"/><rect x="19" y="24" width="18" height="128" rx="2" fill="rgba(255,255,255,.055)"/><rect x="8" y="84" width="114" height="44" fill="rgba(0,0,0,.2)"/><rect x="8" y="84" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="8" y="128" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="20" y="96" width="72" height="5" rx="2.5" fill="rgba(255,255,255,.2)"/><rect x="20" y="116" width="36" height="7" fill="#C41E1E" rx="1.5"/><ellipse cx="65" cy="25" rx="57" ry="10" fill="#303030"/><ellipse cx="65" cy="22" rx="52" ry="7.5" fill="#383838"/><circle cx="65" cy="17" r="13" fill="#282828"/><circle cx="65" cy="15" r="9" fill="#C41E1E"/><circle cx="65" cy="12.5" r="5.5" fill="#d82020"/><ellipse cx="65" cy="151" rx="57" ry="9.5" fill="#181818"/><path d="M 21 22 Q 65 4 109 22" stroke="#505050" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="21" cy="22" r="5.5" fill="#424242"/><circle cx="109" cy="22" r="5.5" fill="#424242"/></svg></div><div class="pi-body"><div class="pi-cat">Tapón plástico · Gran formato</div><h3>Envase neutro con manija 18000 cc</h3><p>18 litros con tapón boquilla y manija. Almacenamiento y transporte de líquidos a granel.</p><div class="pi-tags"><span class="ptag r">18 litros</span><span class="ptag">Con manija</span></div></div></div>
+      </div></div>
+    </div>
+
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Línea Envases Masilla</span>
+        <div class="pline-meta"><span class="pline-count">2 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-neutro_500-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 120" fill="none"><defs><linearGradient id="m1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1c1c1c"/><stop offset="42%" stop-color="#424242"/><stop offset="62%" stop-color="#525252"/><stop offset="100%" stop-color="#1c1c1c"/></linearGradient></defs><rect x="15" y="30" width="90" height="72" rx="3" fill="url(#m1)"/><rect x="25" y="30" width="14" height="72" rx="1" fill="rgba(255,255,255,.06)"/><rect x="15" y="58" width="90" height="28" fill="rgba(0,0,0,.22)"/><rect x="15" y="58" width="90" height=".8" fill="rgba(255,255,255,.12)"/><rect x="23" y="66" width="54" height="3.5" rx="1.5" fill="rgba(255,255,255,.2)"/><rect x="23" y="76" width="30" height="6" fill="#C41E1E" rx="1.5"/><ellipse cx="60" cy="31" rx="45" ry="9.5" fill="#343434"/><ellipse cx="60" cy="28" rx="41" ry="7" fill="#3c3c3c"/><ellipse cx="60" cy="25" rx="36" ry="5.5" fill="#424242"/><ellipse cx="60" cy="101" rx="45" ry="8.5" fill="#1c1c1c"/></svg></div><div class="pi-body"><div class="pi-cat">Masilla · 1 kg</div><h3>Envase masilla 1 kg</h3><p>Boca amplia para masillas, selladores y productos de consistencia pastosa. Extracción cómoda y limpia.</p><div class="pi-tags"><span class="ptag r">1 kg</span><span class="ptag">Apertura amplia</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-masilla_3-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 130 140" fill="none"><defs><linearGradient id="m2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="40%" stop-color="#3c3c3c"/><stop offset="60%" stop-color="#4c4c4c"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient></defs><rect x="8" y="24" width="114" height="100" rx="4" fill="url(#m2)"/><rect x="21" y="24" width="18" height="100" rx="2" fill="rgba(255,255,255,.055)"/><rect x="8" y="72" width="114" height="36" fill="rgba(0,0,0,.2)"/><rect x="8" y="72" width="114" height="1" fill="rgba(255,255,255,.12)"/><rect x="20" y="82" width="72" height="5" rx="2.5" fill="rgba(255,255,255,.2)"/><rect x="20" y="100" width="44" height="8" fill="#C41E1E" rx="2"/><ellipse cx="65" cy="25" rx="57" ry="10.5" fill="#303030"/><ellipse cx="65" cy="22" rx="52" ry="8" fill="#383838"/><ellipse cx="65" cy="19" rx="46" ry="6.5" fill="#3e3e3e"/><ellipse cx="65" cy="123" rx="57" ry="9.5" fill="#1a1a1a"/></svg></div><div class="pi-body"><div class="pi-cat">Masilla · 4 kg</div><h3>Envase masilla 4 kg</h3><p>4 kg para masillas industriales y automotrices. Facilita la extracción en procesos productivos continuos.</p><div class="pi-tags"><span class="ptag r">4 kg</span><span class="ptag">Industrial</span><span class="ptag">Automotriz</span></div></div></div>
+      </div></div>
+    </div>
+
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Línea de Envases Especiales</span>
+        <div class="pline-meta"><span class="pline-count">3 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-especial_3-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 140" fill="none"><defs><linearGradient id="e1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a2010"/><stop offset="40%" stop-color="#7a4a28"/><stop offset="60%" stop-color="#8a5a30"/><stop offset="100%" stop-color="#3a2010"/></linearGradient></defs><rect x="22" y="40" width="76" height="85" rx="3" fill="url(#e1)"/><rect x="31" y="40" width="13" height="85" rx="1" fill="rgba(255,255,255,.08)"/><rect x="22" y="75" width="76" height="30" fill="rgba(0,0,0,.2)"/><rect x="22" y="75" width="76" height="1" fill="rgba(255,255,255,.2)"/><rect x="22" y="105" width="76" height="1" fill="rgba(255,255,255,.2)"/><rect x="30" y="84" width="50" height="4.5" rx="2" fill="rgba(255,255,255,.3)"/><ellipse cx="60" cy="41" rx="38" ry="7.5" fill="#6a3e20"/><ellipse cx="60" cy="38" rx="34" ry="6" fill="#7a4a28"/><ellipse cx="60" cy="41" rx="56" ry="10" fill="none" stroke="#8a5030" stroke-width="3.5"/><ellipse cx="60" cy="30" rx="30" ry="12" fill="#7a4828"/><ellipse cx="60" cy="27" rx="25" ry="9" fill="#8a5230"/><ellipse cx="60" cy="24" rx="18" ry="6.5" fill="#9a6038"/><ellipse cx="60" cy="124" rx="38" ry="7" fill="#2a1808"/></svg></div><div class="pi-body"><div class="pi-cat">Especiales · Regalería</div><h3>Envase tapa sombrero</h3><p>Lata decorativa tapa sombrero para regalería corporativa, confitería y packaging premium.</p><div class="pi-tags"><span class="ptag r">Especial</span><span class="ptag">Regalería</span><span class="ptag">Personalizable</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/product-especial_2-370x395.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 140" fill="none"><defs><linearGradient id="e2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0a1828"/><stop offset="38%" stop-color="#1e3858"/><stop offset="58%" stop-color="#264868"/><stop offset="100%" stop-color="#0a1828"/></linearGradient></defs><rect x="18" y="22" width="84" height="108" rx="3" fill="url(#e2)"/><rect x="28" y="22" width="14" height="108" rx="1" fill="rgba(255,255,255,.055)"/><rect x="18" y="72" width="84" height="40" fill="rgba(0,0,0,.22)"/><rect x="18" y="72" width="84" height="1" fill="rgba(100,160,220,.25)"/><rect x="18" y="112" width="84" height="1" fill="rgba(100,160,220,.25)"/><rect x="26" y="82" width="58" height="4.5" rx="2" fill="rgba(255,255,255,.3)"/><rect x="26" y="103" width="36" height="6" fill="#C41E1E" rx="1.5"/><ellipse cx="60" cy="23" rx="42" ry="8.5" fill="#1e3858"/><ellipse cx="60" cy="20" rx="38" ry="6.5" fill="#183050"/><ellipse cx="60" cy="17" rx="33" ry="5" fill="#122448"/><circle cx="60" cy="14" r="10" fill="#0e1e38"/><circle cx="60" cy="12" r="7" fill="#C41E1E"/><circle cx="60" cy="10" r="4" fill="#d82020"/><ellipse cx="60" cy="129" rx="42" ry="7.5" fill="#081028"/></svg></div><div class="pi-body"><div class="pi-cat">Especiales · A pedido</div><h3>Envase especial con tapón plástico</h3><p>Formato especial personalizado según los requerimientos técnicos del cliente.</p><div class="pi-tags"><span class="ptag r">A pedido</span><span class="ptag">Diseño personalizado</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/especialess.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 140 155" fill="none"><defs><linearGradient id="e3a" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#6a0808"/><stop offset="50%" stop-color="#b01818"/><stop offset="100%" stop-color="#6a0808"/></linearGradient><linearGradient id="e3b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#081828"/><stop offset="50%" stop-color="#183860"/><stop offset="100%" stop-color="#081828"/></linearGradient><linearGradient id="e3c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#081208"/><stop offset="50%" stop-color="#184018"/><stop offset="100%" stop-color="#081208"/></linearGradient></defs><rect x="8" y="35" width="36" height="105" rx="2" fill="url(#e3a)"/><ellipse cx="26" cy="36" rx="18" ry="4" fill="#901010"/><ellipse cx="26" cy="140" rx="18" ry="3.5" fill="#400"/><rect x="14" y="78" width="24" height="26" fill="rgba(255,255,255,.08)"/><rect x="16" y="84" width="18" height="2.5" rx="1" fill="rgba(255,255,255,.3)"/><rect x="52" y="28" width="36" height="112" rx="2" fill="url(#e3b)"/><ellipse cx="70" cy="29" rx="18" ry="4" fill="#1a3858"/><ellipse cx="70" cy="140" rx="18" ry="3.5" fill="#081828"/><rect x="58" y="78" width="24" height="24" fill="rgba(255,255,255,.06)"/><rect x="60" y="84" width="18" height="2.5" rx="1" fill="rgba(255,255,255,.28)"/><rect x="96" y="40" width="36" height="100" rx="2" fill="url(#e3c)"/><ellipse cx="114" cy="41" rx="18" ry="4" fill="#1a4018"/><ellipse cx="114" cy="140" rx="18" ry="3.5" fill="#082008"/><rect x="102" y="76" width="24" height="24" fill="rgba(255,255,255,.06)"/><rect x="104" y="82" width="18" height="2.5" rx="1" fill="rgba(255,255,255,.28)"/></svg></div><div class="pi-body"><div class="pi-cat">Especiales · Litografiados</div><h3>Envases litografiados personalizados</h3><p>Litografía, tratamientos de barniz y formatos a medida para cualquier requerimiento fuera de catálogo.</p><div class="pi-tags"><span class="ptag r">100% personalizable</span><span class="ptag">A medida</span></div></div></div>
+      </div></div>
+    </div>
+
+    <div class="pline">
+      <button class="pline-btn" aria-expanded="false" onclick="toggleLine(this)">
+        <span class="pline-title">Línea de Tapones y Manijas</span>
+        <div class="pline-meta"><span class="pline-count">3 productos</span><span class="pline-chevron">▾</span></div>
+      </button>
+      <div class="pline-body"><div class="plist">
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/producto-tapon_verde.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="58" r="36" fill="#2a2a2a"/><circle cx="60" cy="58" r="31" fill="#323232"/><circle cx="60" cy="58" r="25" fill="#C41E1E"/><circle cx="60" cy="58" r="19" fill="#d42020"/><circle cx="60" cy="56" r="13" fill="#c01818"/><ellipse cx="60" cy="58" r="36" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2"/><ellipse cx="60" cy="58" r="30" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1.5"/><rect x="26" y="55" width="68" height="1.5" rx=".75" fill="rgba(0,0,0,.3)"/><rect x="26" y="60" width="68" height="1.5" rx=".75" fill="rgba(0,0,0,.25)"/><ellipse cx="60" cy="44" rx="10" ry="4.5" fill="rgba(255,255,255,.1)"/></svg></div><div class="pi-body"><div class="pi-cat">Accesorios · Tapones plásticos</div><h3>Tapones plásticos — múltiples tamaños</h3><p>Fabricados en planta propia. Compatibilidad total con toda la línea de envases CAN METAL.</p><div class="pi-tags"><span class="ptag r">Varios tamaños</span><span class="ptag">Compatible toda la línea</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/productos66.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 140 100" fill="none"><path d="M 25 75 Q 25 20 70 18 Q 115 20 115 75" stroke="#3a3a3a" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M 25 75 Q 25 22 70 20 Q 115 22 115 75" stroke="#505050" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M 26 75 Q 26 23 70 21 Q 114 23 114 75" stroke="rgba(255,255,255,.06)" stroke-width="2" fill="none"/><circle cx="25" cy="75" r="11" fill="#383838"/><circle cx="25" cy="75" r="7" fill="#444"/><circle cx="25" cy="75" r="4" fill="#C41E1E"/><circle cx="115" cy="75" r="11" fill="#383838"/><circle cx="115" cy="75" r="7" fill="#444"/><circle cx="115" cy="75" r="4" fill="#C41E1E"/></svg></div><div class="pi-body"><div class="pi-cat">Accesorios · Manija metálica</div><h3>Manija de metal</h3><p>Alta resistencia para envases de gran formato. Acero de primera calidad fabricado en planta propia.</p><div class="pi-tags"><span class="ptag r">Metal</span><span class="ptag">Alta resistencia</span></div></div></div>
+        <div class="pi"><div class="pi-img"><img src="http://www.canmetalenvases.com/images/producto-manija.jpg" alt="" loading="lazy" onerror="this.classList.add('err')"><svg viewBox="0 0 140 100" fill="none"><path d="M 25 80 Q 25 18 70 15 Q 115 18 115 80" stroke="#C41E1E" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M 25 80 Q 25 20 70 17 Q 115 20 115 80" stroke="#d43030" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M 26 80 Q 26 22 70 19 Q 114 22 114 80" stroke="rgba(255,255,255,.12)" stroke-width="2" fill="none"/><circle cx="25" cy="80" r="13" fill="#900"/><circle cx="25" cy="80" r="9" fill="#a01010"/><circle cx="25" cy="80" r="5" fill="#c01818"/><circle cx="115" cy="80" r="13" fill="#900"/><circle cx="115" cy="80" r="9" fill="#a01010"/><circle cx="115" cy="80" r="5" fill="#c01818"/><path d="M 40 52 Q 70 42 100 52" stroke="rgba(255,255,255,.1)" stroke-width="1.5" fill="none"/></svg></div><div class="pi-body"><div class="pi-cat">Accesorios · Manija plástica</div><h3>Manija de plástico</h3><p>Ergonómica para envases tipo pail. Confort en manejo y transporte del producto terminado.</p><div class="pi-tags"><span class="ptag r">Plástico</span><span class="ptag">Ergonómica</span></div></div></div>
+      </div></div>
+    </div>
+
+    <div class="cat-footer"><a href="#contacto" class="btn-primary">Consultar por cualquier producto</a></div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<div class="about-wrap" id="nosotros">
+  <div class="about-l">
+    <div class="label rv">Empresa</div>
+    <h2 class="rv">FABRICACIÓN<br>INTEGRAL.</h2>
+    <p class="lead rv">CAN METAL SAS es una empresa cordobesa con más de 30 años en la fabricación de envases de hojalata. Matricería, maquinaria y desarrollo, todo bajo el mismo techo, sin intermediarios.</p>
+    <div class="about-photo rvl">
+      <img src="http://www.canmetalenvases.com/images/fabrica.jpg" alt="Planta CAN METAL SAS">
+    </div>
+  </div>
+  <div class="about-r">
+    <div class="metrics rv">
+      <div class="metric"><div class="metric-n">+<span>30</span></div><div class="metric-l">Años en el mercado</div></div>
+      <div class="metric"><div class="metric-n"><span>7</span></div><div class="metric-l">Líneas de producto</div></div>
+      <div class="metric"><div class="metric-n"><span>100</span>%</div><div class="metric-l">Fabricación propia</div></div>
+      <div class="metric"><div class="metric-n"><span>24</span>h</div><div class="metric-l">Tiempo de respuesta</div></div>
+    </div>
+    <div class="feat-list rv">
+      <div class="feat"><div class="feat-n">01</div><div><h4>Matricería y maquinaria propias</h4><p>Taller de mantenimiento y desarrollo propio. Incorporación permanente de tecnología para optimizar procesos.</p></div></div>
+      <div class="feat"><div class="feat-n">02</div><div><h4>Tratamientos de barniz y litografía</h4><p>Neutros, litografiados y tratamientos especiales para pinturas, diluyentes, químicos y sanitarios.</p></div></div>
+      <div class="feat"><div class="feat-n">03</div><div><h4>Stock permanente, entrega inmediata</h4><p>Líneas principales en stock. Plazos acordados para trabajos especiales. Despacho a todo el país.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- INDUSTRIAS -->
+<section id="industrias">
+  <div class="ind-head rv">
+    <div class="label">Sectores atendidos</div>
+    <h2>INDUSTRIAS QUE <span class="dim">TRABAJAN CON NOSOTROS</span></h2>
+  </div>
+  <div class="ind-table">
+    <div class="ind-row rv"><div class="ind-n">01</div><div class="ind-body"><div class="ind-name">Pinturas & Recubrimientos</div><div class="ind-desc">Industrial, doméstica, sintética, látex y asfáltica. El sector de mayor volumen en nuestra producción.</div></div><span class="ind-tag">Alta demanda</span></div>
+    <div class="ind-row rv"><div class="ind-n">02</div><div class="ind-body"><div class="ind-name">Diluyentes & Solventes</div><div class="ind-desc">Cierre hermético y tratamientos especiales para productos volátiles e inflamables.</div></div><span class="ind-tag">Cierre hermético</span></div>
+    <div class="ind-row rv"><div class="ind-n">03</div><div class="ind-body"><div class="ind-name">Química & Sanitaria</div><div class="ind-desc">Barniz interior para productos químicos, desinfectantes y sanitarios. Resistencia certificada.</div></div><span class="ind-tag">Barniz protector</span></div>
+    <div class="ind-row rv"><div class="ind-n">04</div><div class="ind-body"><div class="ind-name">Masillas & Selladores</div><div class="ind-desc">Línea especial para masillas automotrices, selladores industriales y productos semisólidos.</div></div><span class="ind-tag">Línea dedicada</span></div>
+    <div class="ind-row rv"><div class="ind-n">05</div><div class="ind-body"><div class="ind-name">Regalería & Packaging</div><div class="ind-desc">Latas decorativas y formatos especiales para regalería corporativa y packaging de marca.</div></div><span class="ind-tag">Personalizable</span></div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section id="proceso">
+  <div class="proc-head rv">
+    <div class="label">Cómo trabajamos</div>
+    <h2>DEL PEDIDO A SU FÁBRICA <span class="dim">EN CUATRO PASOS</span></h2>
+  </div>
+  <div class="proc-grid rv">
+    <div class="pstep"><div class="step-num">01 — Consulta</div><h4>Consulta técnica</h4><p>Describa el producto, rubro y especificaciones. Asesoramiento técnico sin cargo.</p></div>
+    <div class="pstep"><div class="step-num">02 — Propuesta</div><h4>Cotización en 24 hs</h4><p>Propuesta detallada con especificaciones, precio y plazo. Sin sorpresas.</p></div>
+    <div class="pstep"><div class="step-num">03 — Producción</div><h4>Fabricación propia</h4><p>Producción en planta Córdoba. Matricería propia y control de calidad en cada etapa.</p></div>
+    <div class="pstep"><div class="step-num">04 — Entrega</div><h4>Entrega o retiro</h4><p>Despacho a todo el país o retiro directo en planta. Coordinamos según su necesidad.</p></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <h2>¿NECESITA UN ENVASE <span class="dim">PARA SU PRODUCTO?</span></h2>
+  <a href="#contacto" class="btn-white">Solicitar cotización</a>
+</div>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="cl">
+    <div class="label rv">Contacto</div>
+    <h2 class="rv">HABLEMOS DE <span class="dim">SU PROYECTO</span></h2>
+    <p class="lead rv">Respondemos en menos de 24 horas hábiles. Sin compromiso.</p>
+    <div class="ci-list rv">
+      <div class="ci"><div class="ci-ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="ci-l">Dirección</div><div class="ci-v">Juan B. Justo 7887, Córdoba Capital</div></div></div>
+      <div class="ci"><div class="ci-ico"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.6 19.4 19.45 19.45 0 0 1 5.41 12 19.79 19.79 0 0 1 2.1 3.18 2 2 0 0 1 4.07 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="ci-l">Teléfono</div><div class="ci-v"><a href="tel:+5403514998300">(0351) 499-8300</a></div></div></div>
+      <div class="ci"><div class="ci-ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><div class="ci-l">WhatsApp</div><div class="ci-v"><a href="https://wa.me/5493514998300" target="_blank">Escribanos por WhatsApp →</a></div></div></div>
+      <div class="ci"><div class="ci-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><div><div class="ci-l">Horario</div><div class="ci-v">Lunes a Viernes · 8:00 a 17:00 hs</div></div></div>
+    </div>
+  </div>
+  <div class="cr rv">
+    <div class="form-title">Solicitar cotización</div>
+    <div class="frow"><div class="fg"><label>Nombre y apellido</label><input type="text" placeholder="Su nombre completo"></div><div class="fg"><label>Empresa</label><input type="text" placeholder="Nombre de la empresa"></div></div>
+    <div class="frow"><div class="fg"><label>Teléfono</label><input type="tel" placeholder="+54 9 351 ..."></div><div class="fg"><label>Email</label><input type="email" placeholder="nombre@empresa.com"></div></div>
+    <div class="fg"><label>Línea de producto</label><select><option value="">Seleccione la línea...</option><option>Cierre Doble Contacto (Tapa Americana)</option><option>Pails (Tapa desmontable)</option><option>Tapa Hermética</option><option>Tapón Plástico / Boquilla</option><option>Envases Masilla</option><option>Envases Especiales / A medida</option><option>Tapones y Manijas</option><option>Necesito asesoramiento</option></select></div>
+    <div class="fg"><label>Detalle del pedido</label><textarea placeholder="Capacidad, cantidad estimada, acabado (neutro / litografiado), sistema de cierre..."></textarea></div>
+    <button class="bsub" id="sbtn">Enviar solicitud</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fg-grid">
+    <div>
+      <a href="#" class="fb-logo"><div class="logo-block"><span>CAN</span><span>METAL</span></div></a>
+      <p class="fb-desc">Fábrica de envases de hojalata en Córdoba. Diseño, matricería y producción 100% propios. Est. 1990.</p>
+    </div>
+    <div class="fc"><h5>Productos</h5><ul><li><a href="#productos">Cierre Doble Contacto</a></li><li><a href="#productos">Línea Pails</a></li><li><a href="#productos">Tapa Hermética</a></li><li><a href="#productos">Tapón Plástico</a></li><li><a href="#productos">Envases Masilla</a></li><li><a href="#productos">Especiales</a></li></ul></div>
+    <div class="fc"><h5>Empresa</h5><ul><li><a href="#nosotros">Quiénes somos</a></li><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#industrias">Industrias</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+    <div class="fc"><h5>Contacto</h5><ul><li><a href="tel:+5403514998300">(0351) 499-8300</a></li><li><a href="https://wa.me/5493514998300" target="_blank">WhatsApp</a></li><li><a href="#">Juan B. Justo 7887</a></li><li><a href="#">Córdoba Capital</a></li></ul></div>
+  </div>
+  <div class="fbot">
+    <p>© 2025 CAN METAL SAS · Todos los derechos reservados</p>
+    <div class="fbadges"><span class="fbadge">Fabricación Argentina</span><span class="fbadge">Est. 1990</span></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5493514998300" target="_blank" class="wa">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',window.scrollY>40);
+  nav.style.height = window.scrollY>80?'58px':'70px';
+});
+const hbg=document.getElementById('hbg');
+const ul=document.getElementById('navul');
+hbg.addEventListener('click',()=>ul.classList.toggle('open'));
+ul.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>ul.classList.remove('open')));
+const catToggle=document.getElementById('catToggle');
+const catBody=document.getElementById('catBody');
+catToggle.addEventListener('click',()=>{
+  const open=catBody.classList.toggle('open');
+  catToggle.classList.toggle('open',open);
+  catToggle.setAttribute('aria-expanded',open);
+  catToggle.querySelector('span:first-child').textContent=open?'Ocultar catálogo':'Ver catálogo completo';
+  if(open)setTimeout(()=>catBody.scrollIntoView({behavior:'smooth',block:'start'}),50);
+});
+function toggleLine(btn){
+  const body=btn.nextElementSibling;
+  const open=body.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open);
+  btn.closest('.cat-body').querySelectorAll('.pline-body').forEach(b=>{
+    if(b!==body){b.classList.remove('open');b.previousElementSibling.setAttribute('aria-expanded','false');}
+  });
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on');}),{threshold:.07});
+document.querySelectorAll('.rv,.rvl').forEach(el=>io.observe(el));
+document.getElementById('sbtn').addEventListener('click',function(){
+  this.textContent='Consulta recibida — le contactamos en 24 hs';
+  this.style.background='#1a5e30';
+  setTimeout(()=>{this.textContent='Enviar solicitud';this.style.background='';},5000);
+});
+</script>
+</body>
+</html>
